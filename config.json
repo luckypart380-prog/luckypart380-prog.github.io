@@ -1,1 +1,25 @@
-{"appDownload":"https://wa.me/94782076293","contacts":{"facebookGroup":"https://facebook.com/groups/696266552924676/","telegram":"https://t.me/+JUAbwNIOTGplOWFl","whatsapp":"https://wa.me/94782076293","youtube":"https://youtu.be/PZbxutiZNkI?si=qXywl1qiD-Jrk7sq"},"siteName":"PASINDU SERVICE","tagline":"Welcome to our Premium Service","videos":[{"description":"මේ වීඩියෝ එකේ විස්තරය මෙතනට දාන්න. Admin Panel එකෙන් මේක update කරන්න පුළුවන්.","thumbnailUrl":"","title":"Video 01","videoUrl":""},{"description":"දෙවැනි වීඩියෝ එකේ විස්තරය මෙතනට දාන්න. Admin Panel එකෙන් මේක update කරන්න පුළුවන්.","thumbnailUrl":"","title":"Video 02","videoUrl":""}]}
+{
+  "siteName": "PASINDU SERVICE",
+  "tagline": "Welcome to our Premium Service",
+  "videos": [
+    {
+      "title": "Video 01",
+      "description": "Check",
+      "videoUrl": "https://youtu.be/Ji92kHvQAl8",
+      "thumbnailUrl": ""
+    },
+    {
+      "title": "Video 02",
+      "description": "දෙවැනි වීඩියෝ එකේ විස්තරය මෙතනට දාන්න. Admin Panel එකෙන් මේක update කරන්න පුළුවන්.",
+      "videoUrl": "",
+      "thumbnailUrl": ""
+    }
+  ],
+  "contacts": {
+    "whatsapp": "https://wa.me/94782076293",
+    "youtube": "https://youtu.be/PZbxutiZNkI?si=qXywl1qiD-Jrk7sq",
+    "telegram": "https://t.me/+JUAbwNIOTGplOWFl",
+    "facebookGroup": "https://facebook.com/groups/696266552924676/"
+  },
+  "appDownload": "https://wa.me/94782076293"
+}
