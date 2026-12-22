@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin Panel — PASINDU SERVICE</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💎</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🔐 Admin Panel</h1>
+  <p class="tagline">PASINDU SERVICE</p>
+</header>
+<div class="admin-wrap">
+  <div class="panel">
+    <div class="warn">
+      ⚠️ මේ පිටුවෙන් වීඩියෝ සහ links update වෙන්නේ GitHub එක හරහායි.
+      ඒකට GitHub token එකක් ඕන. Token එක මේ පිටුවේ කොහෙවත් save වෙන්නේ නැහැ —
+      පිටුව වහපු ගමන් නැති වෙනවා. Token එක කාටවත් යවන්න එපා, code එකට දාන්නත් එපා.
+      හදන විදිහ README එකේ තියෙනවා.
+    </div>
+    <label for="owner">GitHub Owner</label>
+    <input id="owner" value="signalapp65-max" autocomplete="off">
+    <label for="repo">Repository</label>
+    <input id="repo" value="pasindu-video-hub" autocomplete="off">
+    <label for="branch">Branch</label>
+    <input id="branch" value="main" autocomplete="off">
+    <label for="token">GitHub Token (fine-grained, මේ repo එකට විතරක්)</label>
+    <input id="token" type="password" autocomplete="off" placeholder="github_pat_...">
+    <button id="loadBtn" class="action" type="button">දැනට තියෙන විස්තර Load කරන්න</button>
+    <div id="status" role="status"></div>
+  </div>
+
+  <form id="editForm" hidden>
+    <div class="panel">
+      <h2 style="text-align:left;margin-top:0">🎥 Video 01</h2>
+      <label>Title එක</label><input id="v0title">
+      <label>Description එක</label><textarea id="v0desc"></textarea>
+      <label>Video link එක (YouTube / embed / mp4)</label><input id="v0url" placeholder="https://...">
+      <label>Thumbnail image link එක</label><input id="v0thumb" placeholder="https://...">
+    </div>
+    <div class="panel">
+      <h2 style="text-align:left;margin-top:0">🎥 Video 02</h2>
+      <label>Title එක</label><input id="v1title">
+      <label>Description එක</label><textarea id="v1desc"></textarea>
+      <label>Video link එක (YouTube / embed / mp4)</label><input id="v1url" placeholder="https://...">
+      <label>Thumbnail image link එක</label><input id="v1thumb" placeholder="https://...">
+    </div>
+    <div class="panel">
+      <h2 style="text-align:left;margin-top:0">📲 Links</h2>
+      <label>WhatsApp link එක</label><input id="cWhatsapp">
+      <label>YouTube link එක</label><input id="cYoutube">
+      <label>Telegram link එක</label><input id="cTelegram">
+      <label>Facebook Group link එක</label><input id="cFacebook">
+      <label>⬇️ ඇප් එක ඩව්න්ලෝඩ් කරන link එක</label><input id="cDownload">
+      <button id="saveBtn" class="action" type="submit">💾 Save කරලා Publish කරන්න</button>
+      <p>Save කළාම GitHub Pages එක update වෙන්න විනාඩියක් විතර යන්න පුළුවන්.</p>
+    </div>
+  </form>
+</div>
+<script src="admin.js"></script>
+</body>
+</html>
